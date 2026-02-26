@@ -1,0 +1,9 @@
+<h2>Dashboard</h2>
+
+<button ng-click="loadUsers()">Load Users</button>
+
+<ul>
+    <li ng-repeat="user in users">
+        {{user.name}} - {{user.email}}
+    </li>
+</ul>

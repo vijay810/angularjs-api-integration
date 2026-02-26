@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS Admin App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- AngularJS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.js"></script>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body ng-controller="LayoutController">
+
+    <!-- Header -->
+    <div ng-include="'app/components/header/header.html'"></div>
+
+    <div class="layout">
+        <!-- Sidebar -->
+        <div ng-include="'app/components/sidebar/sidebar.html'"></div>
+
+        <!-- Content -->
+        <div class="content" ng-view></div>
+    </div>
+
+    <!-- Footer -->
+    <div ng-include="'app/components/footer/footer.html'"></div>
+
+    <!-- Angular Files -->
+    <script src="app/app.module.js"></script>
+    <script src="app/app.routes.js"></script>
+
+    <script src="app/components/layout.controller.js"></script>
+
+    <script src="app/services/user.service.js"></script>
+    <script src="app/pages/dashboard/dashboard.controller.js"></script>
+
+</body>
+</html>
